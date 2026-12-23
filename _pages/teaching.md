@@ -10,6 +10,20 @@ author_profile: true
 # University Courses
 _________________
 
+## 2026-2027
+_________________
+
+II Semester
+
+STRUMENTI PER L'ANALISI DEI DATI NELLE ORGANIZZAZIONI - 2026/27 (In Italiano)
+
+Classroom website:
+<a href="https://classroom.google.com/c/OTA0MTY3Nzc5NTcz?cjc=mlsw7qcm"> LINK </a>
+
+Course Code:
+kgekpfoy
+
+_________________
 
 ## 2025-2026
 _________________
